@@ -1,0 +1,19 @@
+{
+  "title":   "Why BrowserStack Test Platform?",
+  "subject": "BrowserStack product overview — web testing, app testing, and platform statistics",
+  "lang":    "en-US",
+  "blocks": [
+    ["Document", null, null],
+    ["H1",    0,  "Why BrowserStack test platform?"],
+    ["P",     1,  "Tagline: Expand test coverage, Scale test automation, Testing and quality insights"],
+    ["P",     2,  "BrowserStack is the world's largest cloud software-testing platform with over 50,000 customers, including Amazon, PayPal, Wells Fargo Bank, Nvidia, MongoDB, Pfizer, GE, Discovery, React JS, Apache, jQuery and others. Used to test web and mobile apps."],
+    ["P",     3,  "Test any app, on any device, at any scale, for any type of testing"],
+    ["H2",    4,  "Web Testing — Test websites or web apps on real browsers"],
+    ["L",     5,  "Web testing products: Live (manual cross-browser testing), Automate (browser automation grid), Percy (automated visual testing and review), Accessibility Testing (test WCAG and ADA compliance), Test Management (unify and track all test cases), Test Observability (test debugging and insights), Low Code Automation (automation without coding)"],
+    ["H2",    6,  "App Testing — Test iOS and Android apps on real devices"],
+    ["L",     7,  "App testing products: App Live (manual real-device testing), App Automate (real device automation cloud), App Percy (automated visual testing and review), Test Management (unify and track all test cases), Test Observability (test debugging and insights), App Accessibility Testing (test WCAG compliance)"],
+    ["P",     8,  "For more information visit: https://www.browserstack.com"],
+    ["H2",    9,  "Platform Statistics"],
+    ["L",     10, "Key stats: 1 Billion+ tests per year, 20,000+ real devices, 19 global data centers in 13 locations, Day 0 new device availability, 30+ native device features"]
+  ]
+}
