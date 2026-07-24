@@ -1,8 +1,8 @@
 """
-tag_pdf_generic.py — Add PDF accessibility tags to any PDF file.
+tag_pdf.py — Add PDF accessibility tags to any PDF file.
 
 Usage:
-    .venv/bin/python3 tag_pdf_generic.py <input.pdf> <output.pdf> [options.json]
+    .venv/bin/python3 tag_pdf.py <input.pdf> <output.pdf> [options.json]
 
 Arguments:
     input.pdf     Path to the source (untagged) PDF.

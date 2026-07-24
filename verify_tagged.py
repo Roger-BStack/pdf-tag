@@ -1,8 +1,8 @@
 """
-verify_tagged_generic.py — Verify accessibility tags in any tagged PDF.
+verify_tagged.py — Verify accessibility tags in any tagged PDF.
 
 Usage:
-    .venv/bin/python3 verify_tagged_generic.py <tagged.pdf> [--preview N]
+    .venv/bin/python3 verify_tagged.py <tagged.pdf> [--preview N]
 
 Arguments:
     tagged.pdf   Path to the PDF to inspect.
